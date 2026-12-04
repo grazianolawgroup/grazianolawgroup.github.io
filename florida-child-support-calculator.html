@@ -602,6 +602,7 @@ return '<div class="result-row"><span><span class="line-label">Line ' + num + '<
 }
 
 function calculate(nOv){
+nOv = (typeof nOv === "number") ? nOv : 0;
 var incomeA = (parseFloat(document.getElementById("incomeA").value) || 0) + (parseFloat(document.getElementById("bonusA").value) || 0) / 12;
 var incomeB = (parseFloat(document.getElementById("incomeB").value) || 0) + (parseFloat(document.getElementById("bonusB").value) || 0) / 12;
 var numChildren = nOv || parseInt(document.getElementById("numChildren").value, 10);

@@ -874,6 +874,14 @@ document.addEventListener('DOMContentLoaded', function () {
   reviewLink.textContent = 'Leave Us a Review';
   reviewSpan.appendChild(reviewLink);
   fb.appendChild(reviewSpan);
+  var liSpan = document.createElement('span');
+  var liLink = document.createElement('a');
+  liLink.href = 'https://www.linkedin.com/company/grazianolawgroup/';
+  liLink.target = '_blank';
+  liLink.rel = 'noopener';
+  liLink.textContent = 'Follow Us on LinkedIn';
+  liSpan.appendChild(liLink);
+  fb.appendChild(liSpan);
   var cookieSpan = document.createElement('span');
   cookieSpan.textContent = 'This site uses analytics cookies and, with your permission, advertising cookies.';
   fb.appendChild(cookieSpan);
